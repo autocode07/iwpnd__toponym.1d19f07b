@@ -1,0 +1,12 @@
+/toponyms/
+/env/
+.ipynb_checkpoints/
+toponym.egg-info/
+
+*.ipynb
+t.py
+__pycache__/
+*.py[cod]
+/.vscode/
+/.pytest_cache/
+/.cache/
