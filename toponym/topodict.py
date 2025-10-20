@@ -38,6 +38,7 @@ class Topodict:
             )
 
     def __getitem__(self, word_ending):
+        """TODO: Implement this function"""
         if not self._loaded:
             raise NameError("load topodict first")
         elif word_ending in self._dict.keys():
