@@ -88,7 +88,7 @@ class Toponym(case.Case):
 
             if all([isinstance(x, str) for x in v]):
                 dd[k] = " ".join([x for x in dd[k]])
-    
+
             elif any([isinstance(x, list) for x in v]):
                 v = [[element] if not isinstance(
                     element, list) else element for element in v]
